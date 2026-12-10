@@ -182,13 +182,23 @@ const Footer = () => {
                   saved jobs and applications in your browser&apos;s local storage.
                 </div>
               </div>
-              <Link
-                to="/contact"
-                className="group relative hover:text-white transition-colors duration-300"
-              >
-                <span className="relative z-10">Contact Us</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </Link>
+              <div className="group md:relative">
+                <Link
+                  to="/contact"
+                  aria-describedby="contact-us-tooltip"
+                  className="relative hover:text-white focus-visible:text-white transition-colors duration-300"
+                >
+                  <span className="relative z-10">Contact Us</span>
+                  <span className="absolute bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300 -inset-2"></span>
+                </Link>
+                <div
+                  id="contact-us-tooltip"
+                  role="tooltip"
+                  className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute bottom-full left-1/2 -translate-x-1/2 z-20 mb-4 w-64 rounded-lg border border-gray-700 bg-gray-800 p-3 text-left text-xs leading-relaxed text-gray-200 shadow-xl transition-all duration-300"
+                >
+                  Send us a message and we&apos;ll get back to you within 24-48 hours.
+                </div>
+              </div>
             </div>
             <div className="text-center md:text-right">
               <div className="text-gray-400 text-sm mb-2">
