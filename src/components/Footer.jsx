@@ -160,10 +160,25 @@ const Footer = () => {
                   sent to our servers.
                 </div>
               </div>
-              <a className="group relative hover:text-white transition-colors duration-300">
-                <span className="relative z-10">Terms of Service</span>
-                <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
-              </a>
+              <div className="group md:relative">
+                <button
+                  type="button"
+                  aria-describedby="terms-of-service-tooltip"
+                  className="relative cursor-pointer hover:text-white focus-visible:text-white transition-colors duration-300"
+                >
+                  <span className="relative z-10">Terms of Service</span>
+                  <span className="absolute bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-300 -inset-2"></span>
+                </button>
+                <div
+                  id="terms-of-service-tooltip"
+                  role="tooltip"
+                  className="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 absolute bottom-full left-1/2 -translate-x-1/2 z-20 mb-4 w-64 rounded-lg border border-gray-700 bg-gray-800 p-3 text-left text-xs leading-relaxed text-gray-200 shadow-xl transition-all duration-300"
+                >
+                  By using JobPortal you agree to use it lawfully and to provide
+                  accurate information. We don&apos;t use tracking cookies; your
+                  data stays in your browser&apos;s local storage.
+                </div>
+              </div>
               <div className="group md:relative">
                 <button
                   type="button"
